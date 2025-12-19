@@ -1,0 +1,4 @@
+2025-12-20 14:00:05 INFO User 'intern_dev' logged in from 10.0.0.15
+2025-12-20 14:15:22 WARNING Sensitive file '/etc/shadow' accessed by 'intern_dev'
+2025-12-20 14:20:10 ERROR High volume outbound traffic (10GB) detected to IP: 203.0.113.42
+2025-12-20 14:25:00 INFO Connection closed from 10.0.0.15

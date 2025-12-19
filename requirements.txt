@@ -1,0 +1,6 @@
+streamlit
+crewai
+langchain-groq
+litellm
+pandas
+python-dotenv
